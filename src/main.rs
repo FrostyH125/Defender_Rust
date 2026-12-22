@@ -1,5 +1,8 @@
-// the way i want this games main combat phase to work, is for it to be based more on smart
-// fighter placement before the night starts, rather than
+// MAJOR CHANGE NUMBER ONE: make it so that you select what kind of resource you want per gatherer, but dont actually select which ones to gather, theyll be more or less automatic
+// MAJOR CHANGE NUMBER TWO: only 3 kinds of fighters: Sword, Mage, and Archer. They gain xp and level up as they kill enemies, and can evolve later into one of 2 paths.
+//  these fighters auto attack, but can be set to target close, closest to monolith, or strongest.
+//  maybe add that retreat button where they go far away from any enemy
+// MAJOR CHANGE NUMBER THREE: add towers that auto attack enemies, also with targeting options.
 
 use crate::{
     ZoomSizes::{FiveX, FourX, SevenX, SixX, ThreeX, TwoX},
