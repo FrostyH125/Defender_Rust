@@ -1,4 +1,9 @@
 // MAJOR CHANGE NUMBER ONE: make it so that you select what kind of resource you want per gatherer, but dont actually select which ones to gather, theyll be more or less automatic
+//  - make it so buttons only have to match on characters and not objects
+//  - make the grass actions and the tree actions not push a list of selected objects
+//  - change the gatherer to automatically find new objects instead of going off of a list
+//  - the only way to manage which resources and where the gatherer is gathering is to move the gatherer and then click an action button
+// 
 // MAJOR CHANGE NUMBER TWO: only 3 kinds of fighters: Sword, Mage, and Archer. They gain xp and level up as they kill enemies, and can evolve later into one of 2 paths.
 //  these fighters auto attack, but can be set to target close, closest to monolith, or strongest.
 //  maybe add that retreat button where they go far away from any enemy
@@ -394,6 +399,7 @@ fn main() {
     }
 }
 
+// yes this is absolutely a ridiculous function but i wanted this hidden away because its disgusting and only one time use
 #[inline]
 fn set_shader_values(
     current_zoom: ZoomSizes,
